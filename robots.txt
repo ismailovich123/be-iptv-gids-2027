@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://ismailovich123.github.io/be-iptv-gids-2027/sitemap.xml
+# LLMs: https://ismailovich123.github.io/be-iptv-gids-2027/llms.txt
